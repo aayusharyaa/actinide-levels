@@ -1,0 +1,2 @@
+source,spectrum,element,ion_charge,wavelength_nm,wavelength_medium,wavenumber_vac_cm,intensity_raw,E_odd_raw,J_odd_raw,E_even_raw,J_even_raw,odd_level_index,even_level_index,ritz_minus_obs_cm,ref_wavelengths,note,source_file
+BW92,Np II,Np,1,538.098,air,18578.809,300 s,5 451,5,24 030,4,,43,,(76.14),,Np-Wv.html

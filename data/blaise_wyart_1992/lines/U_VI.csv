@@ -1,0 +1,9 @@
+source,spectrum,element,ion_charge,wavelength_nm,wavelength_medium,wavenumber_vac_cm,intensity_raw,E_odd_raw,J_odd_raw,E_even_raw,J_even_raw,odd_level_index,even_level_index,ritz_minus_obs_cm,ref_wavelengths,note,source_file
+BW92,U VI,U,5,80.0727,vacuum,124886.509,10,215 885,3/2,90 999,3/2,6,2,-0.309,(76.5),,UVI-Wv.html
+BW92,U VI,U,5,86.6737,vacuum,115375.252,120,215 885,3/2,100 510,5/2,6,3,0.048,(76.5),,UVI-Wv.html
+BW92,U VI,U,5,97.713,vacuum,102340.528,100,193 340,1/2,90 999,3/2,5,2,0.072,(76.5),,UVI-Wv.html
+BW92,U VI,U,5,99.4923,vacuum,100510.291,60,0,5/2,100 510,5/2,0,3,0.209,(76.5),,UVI-Wv.html
+BW92,U VI,U,5,107.6407,vacuum,92901.663,800,7 608,7/2,100 510,5/2,1,3,0.237,(76.5),,UVI-Wv.html
+BW92,U VI,U,5,109.8903,vacuum,90999.843,700,0,5/2,90 999,3/2,0,2,-0.243,(76.5),,UVI-Wv.html
+BW92,U VI,U,5,134.3397,vacuum,74438.159,200,215 885,3/2,141 447,1/2,6,4,0.141,(76.5),,UVI-Wv.html
+BW92,U VI,U,5,192.7048,vacuum,51892.843,400,193 340,1/2,141 447,1/2,5,4,-0.143,(76.5),,UVI-Wv.html

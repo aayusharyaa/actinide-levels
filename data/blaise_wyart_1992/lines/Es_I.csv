@@ -1,0 +1,20 @@
+source,spectrum,element,ion_charge,wavelength_nm,wavelength_medium,wavenumber_vac_cm,intensity_raw,E_odd_raw,J_odd_raw,E_even_raw,J_even_raw,odd_level_index,even_level_index,ritz_minus_obs_cm,ref_wavelengths,note,source_file
+BW92,Es I,Es,0,281.515,air,35511.628,3 000 l,0,15/2,35 507,13/2,0,21,-3.888,,level match doubtful (Ritz - observed > 1 cm-1),Es-Wv.html
+BW92,Es I,Es,0,313.525,air,31886.143,3 000,0,15/2,31 886,13/2,0,16,0.157,,,Es-Wv.html
+BW92,Es I,Es,0,342.312,air,29204.74,300 l,0,15/2,29 204,13/2,0,14,0.15,,,Es-Wv.html
+BW92,Es I,Es,0,342.848,air,29159.084,10 000 s,0,15/2,29 159,"15,17/2",0,13,0.196,,,Es-Wv.html
+BW92,Es I,Es,0,348.459,air,28689.569,3 000 s,0,15/2,28 689,"15,17/2",0,12,0.171,,,Es-Wv.html
+BW92,Es I,Es,0,349.811,air,28578.688,10 000 s,0,15/2,28 578,"15,17/2",0,11,-0.088,,,Es-Wv.html
+BW92,Es I,Es,0,351.433,air,28446.791,10 000 l,0,15/2,28 447,13/2,0,10,0.229,,,Es-Wv.html
+BW92,Es I,Es,0,352.138,air,28389.84,10 000 s,10 244,13/2,38 634,11/2,3,22,-0.09,,,Es-Wv.html
+BW92,Es I,Es,0,352.349,air,28372.84,10 000 s,0,15/2,28 372,"13,15,17/2",0,9,-0.06,,,Es-Wv.html
+BW92,Es I,Es,0,355.534,air,28118.673,10 000 l,0,15/2,28 118,13/2,0,8,-0.023,,,Es-Wv.html
+BW92,Es I,Es,0,373.747,air,26748.462,100 h,8 759,11/2,35 507,13/2,2,21,0.008,,,Es-Wv.html
+BW92,Es I,Es,0,380.149,air,26298.009,10 000 l,7 894,9/2,34 192,,1,20,0.051,,,Es-Wv.html
+BW92,Es I,Es,0,393.077,air,25433.107,3 000,8 759,11/2,34 192,,2,20,0.223,,,Es-Wv.html
+BW92,Es I,Es,0,395.719,air,25263.308,100,10 244,13/2,35 507,13/2,3,21,0.142,,,Es-Wv.html
+BW92,Es I,Es,0,417.694,air,23934.225,1 000 l,7 894,9/2,31 829,11/2,1,15,0.265,,,Es-Wv.html
+BW92,Es I,Es,0,463.166,air,21584.486,100 l,10 244,13/2,31 829,11/2,3,15,0.254,,,Es-Wv.html
+BW92,Es I,Es,0,516.174,air,19367.917,10 000 s,0,15/2,19 367,17/2,0,6,-0.067,,,Es-Wv.html
+BW92,Es I,Es,0,520.44,air,19209.162,10 000 l,0,15/2,19 209,17/2,0,5,-0.012,,,Es-Wv.html
+BW92,Es I,Es,0,561.551,air,17802.879,3 000 l,0,15/2,17 803,19/2,0,,,,,Es-Wv.html

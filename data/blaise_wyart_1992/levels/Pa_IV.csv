@@ -1,0 +1,14 @@
+index,source,spectrum,element,Z,ion_charge,parity,E_cm,E_raw,E_flag,J,J_raw,stat_weight,config,term,lande_g,lande_g_raw,isotope_shift_raw,hfs_W,hfs_A,hfs_B,component_1,component_2,ref_discovery,ref_identification,note,source_file
+0,BW92,Pa IV,Pa,91,3,even,0.0,(0),(),4.0,4,9.0,5f2,3H,,,,,,,90 3H,9 1G,(84.8),,,Pa4.html
+1,BW92,Pa IV,Pa,91,3,even,2878.0,(2 878),(),2.0,2,5.0,5f2,3F,,,,,,,87 3F,12 1D,(84.8),,,Pa4.html
+2,BW92,Pa IV,Pa,91,3,even,4195.0,(4 195),(),5.0,5,11.0,5f2,3H,,,,,,,100 3H,,(84.8),,,Pa4.html
+3,BW92,Pa IV,Pa,91,3,even,6097.0,(6 097),(),3.0,3,7.0,5f2,3F,,,,,,,100 3F,,(84.8),,,Pa4.html
+4,BW92,Pa IV,Pa,91,3,even,6573.0,(6 573),(),4.0,4,9.0,5f2,3F,,,,,,,53 3F,39 1G,(84.8),,,Pa4.html
+5,BW92,Pa IV,Pa,91,3,even,7907.0,(7 907),(),6.0,6,13.0,5f2,3H,,,,,,,95 3H,4 1I,(84.8),,,Pa4.html
+6,BW92,Pa IV,Pa,91,3,even,11267.0,(11 267),(),2.0,2,5.0,5f2,1D,,,,,,,50 1D,39 3P,(84.8),,,Pa4.html
+7,BW92,Pa IV,Pa,91,3,even,11512.0,(11 512),(),0.0,0,1.0,5f2,3P,,,,,,,94 3P,5 1S,(84.8),,,Pa4.html
+8,BW92,Pa IV,Pa,91,3,even,11513.0,(11 513),(),4.0,4,9.0,5f2,1G,,,,,,,51 1G,45 3F,(84.8),,,Pa4.html
+9,BW92,Pa IV,Pa,91,3,even,13124.0,(13 124),(),1.0,1,3.0,5f2,3P,,,,,,,100 3P,,(84.8),,,Pa4.html
+10,BW92,Pa IV,Pa,91,3,even,15558.0,(15 558),(),6.0,6,13.0,5f2,1l,,,,,,,95 1I,4 3H,(84.8),,,Pa4.html
+11,BW92,Pa IV,Pa,91,3,even,16516.0,(16 516),(),2.0,2,5.0,5f2,3P,,,,,,,60 3P,37 1D,(84.8),,,Pa4.html
+12,BW92,Pa IV,Pa,91,3,even,30274.0,(30 274),(),0.0,0,1.0,5f2,1S,,,,,,,94 1S,5 3P,(84.8),,,Pa4.html

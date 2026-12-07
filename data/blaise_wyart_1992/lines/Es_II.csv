@@ -1,0 +1,26 @@
+source,spectrum,element,ion_charge,wavelength_nm,wavelength_medium,wavenumber_vac_cm,intensity_raw,E_odd_raw,J_odd_raw,E_even_raw,J_even_raw,odd_level_index,even_level_index,ritz_minus_obs_cm,ref_wavelengths,note,source_file
+BW92,Es II,Es,1,269.432,air,37104.104,300 l,938,7,38 042,8,1,28,-0.044,,,Es-Wv.html
+BW92,Es II,Es,1,270.384,air,36973.47,100 l,938,7,37 912,6,1,27,0.03,,,Es-Wv.html
+BW92,Es II,Es,1,270.866,air,36907.681,10 000 s,0,8,36 907,9,0,25,0.149,,,Es-Wv.html
+BW92,Es II,Es,1,271.602,air,36807.672,100 s,0,8,36 807,7,0,24,0.048,,,Es-Wv.html
+BW92,Es II,Es,1,272.457,air,36692.172,1 000 s,0,8,36 692,8,0,22,-0.002,,,Es-Wv.html
+BW92,Es II,Es,1,276.576,air,36145.75,1 000 l,938,7,37 084,6,1,26,0.0,,,Es-Wv.html
+BW92,Es II,Es,1,278.71,air,35869.007,3 000 l,938,7,36 807,7,1,24,0.063,,,Es-Wv.html
+BW92,Es II,Es,1,279.611,air,35753.431,1 000 l,938,7,36 692,8,1,22,0.089,,,Es-Wv.html
+BW92,Es II,Es,1,281.515,air,35511.628,3 000 l,938,7,36 450,6,1,21,0.012,,,Es-Wv.html
+BW92,Es II,Es,1,288.584,air,34641.796,100 s,0,8,34 641,7,0,14,0.074,,,Es-Wv.html
+BW92,Es II,Es,1,315.427,air,31693.879,1 000 l,938,7,32 632,"7,8",1,10,-0.009,,,Es-Wv.html
+BW92,Es II,Es,1,352.858,air,28331.913,300 l,9 580,5,37 912,6,5,27,0.017,,,Es-Wv.html
+BW92,Es II,Es,1,354.775,air,28178.828,10 000 s,0,8,28 178,8,0,9,-0.018,,,Es-Wv.html
+BW92,Es II,Es,1,355.553,air,28117.17,100 s,7 588,5,35 705,"4,5",2,18,-0.01,,,Es-Wv.html
+BW92,Es II,Es,1,357.856,air,27936.226,100 s,11 335,7,39 271,7,6,34,0.044,,,Es-Wv.html
+BW92,Es II,Es,1,357.938,air,27929.826,300 s,11 335,7,39 265,6,6,33,0.024,,,Es-Wv.html
+BW92,Es II,Es,1,358.295,air,27901.998,1 000 s,7 588,5,35 490,"4,5",2,16,0.082,,,Es-Wv.html
+BW92,Es II,Es,1,360.243,air,27751.123,10 000 s,0,8,27 751,7,0,8,-0.013,,,Es-Wv.html
+BW92,Es II,Es,1,360.675,air,27717.885,1 000 s,9 085,6,36 803,5,4,23,0.045,,,Es-Wv.html
+BW92,Es II,Es,1,362.452,air,27581.996,100 l,8 123,4,35 705,"4,5",3,18,-0.006,,,Es-Wv.html
+BW92,Es II,Es,1,363.441,air,27506.941,100 l,11 764,6,39 271,7,7,34,0.059,,,Es-Wv.html
+BW92,Es II,Es,1,367.001,air,27240.124,10 000 l,938,7,28 178,8,1,9,0.036,,,Es-Wv.html
+BW92,Es II,Es,1,367.232,air,27222.99,100 l,9 580,5,36 803,5,5,23,0.02,,,Es-Wv.html
+BW92,Es II,Es,1,372.056,air,26870.031,1 000 l,9 580,5,36 450,6,5,21,0.039,,,Es-Wv.html
+BW92,Es II,Es,1,372.855,air,26812.452,10 000 l,938,7,27 751,7,1,8,0.008,,,Es-Wv.html

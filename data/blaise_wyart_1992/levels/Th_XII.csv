@@ -1,0 +1,10 @@
+index,source,spectrum,element,Z,ion_charge,parity,E_cm,E_raw,E_flag,J,J_raw,stat_weight,config,term,lande_g,lande_g_raw,isotope_shift_raw,hfs_W,hfs_A,hfs_B,component_1,component_2,ref_discovery,ref_identification,note,source_file
+0,BW92,Th XII,Th,90,11,even,0.0,0,,0.5,1/2,2.0,5d10(1S).6s,2S,,,,,,,,,(93.2),(93.2),,Th12.html
+1,BW92,Th XII,Th,90,11,odd,671100.0,671 100,,1.5,3/2,4.0,5d9(2D).6s.6p,,,,,,,,"d9<3/2>sp(1/2,1/2)<0>",,(93.2),(93.2),,Th12.html
+2,BW92,Th XII,Th,90,11,odd,687380.0,687 380,,1.5,3/2,4.0,5d9(2D).6s.6p,,,,,,,,"d9<3/2>sp(1/2,1/2)<1>",,(93.2),(93.2),,Th12.html
+3,BW92,Th XII,Th,90,11,odd,689370.0,689 370,,0.5,1/2,2.0,5d9(2D).6s.6p,,,,,,,,"d9<3/2>sp(1/2,1/2)<1>",,(93.2),(93.2),,Th12.html
+4,BW92,Th XII,Th,90,11,odd,708820.0,708 820,,0.5,1/2,2.0,5d10(1S).7p,2P,,,,,,,,,(93.2),(93.2),,Th12.html
+5,BW92,Th XII,Th,90,11,odd,720980.0,720 980,,1.5,3/2,4.0,5d9(2D).6s.6p,,,,,,,,"d9<5/2>sp(1/2,3/2)<2>",,(93.2),(93.2),,Th12.html
+6,BW92,Th XII,Th,90,11,odd,723070.0,723 070,,0.5,1/2,2.0,5d9(2D).6s.6p,,,,,,,,"d9<5/2>sp(1/2,3/2)<2>",,(93.2),(93.2),,Th12.html
+7,BW92,Th XII,Th,90,11,odd,742060.0,742 060,,1.5,3/2,4.0,5d9(2D).6s.6p,,,,,,,,"d9<5/2>sp(1/2,3/2)<1>",,(93.2),(93.2),,Th12.html
+8,BW92,Th XII,Th,90,11,odd,775980.0,775 980,,1.5,3/2,4.0,5d9(2D).6s.6p,,,,,,,,"d9<3/2>sp(1/2,3/2)<2>",,(93.2),(93.2),,Th12.html

@@ -1,0 +1,8 @@
+index,source,spectrum,element,Z,ion_charge,parity,E_cm,E_raw,E_flag,J,J_raw,stat_weight,config,term,lande_g,lande_g_raw,isotope_shift_raw,hfs_W,hfs_A,hfs_B,component_1,component_2,ref_discovery,ref_identification,note,source_file
+0,BW92,U VI,U,92,5,odd,0.0,0.0,,2.5,5/2,6.0,6p6(1S).5f,2F,,,,,,,,,(76.5),(76.5),,U6o.html
+1,BW92,U VI,U,92,5,odd,7608.6,7 608.6,,3.5,7/2,8.0,6p6(1S).5f,2F,,,,,,,,,(76.5),(76.5),,U6o.html
+2,BW92,U VI,U,92,5,even,90999.6,90 999.6,,1.5,3/2,4.0,6p6(1S).6d,2D,,,,,,,,,(76.5),(76.5),,U6e.html
+3,BW92,U VI,U,92,5,even,100510.5,100 510.5,,2.5,5/2,6.0,6p6(1S).6d,2D,,,,,,,,,(76.5),(76.5),,U6e.html
+4,BW92,U VI,U,92,5,even,141447.5,141 447.5,,0.5,1/2,2.0,6p6(1S).7s,2S,,,,,,,,,(76.5),(76.5),,U6e.html
+5,BW92,U VI,U,92,5,odd,193340.2,193 340.2,,0.5,1/2,2.0,6p6(1S).7p,2P,,,,,,,,,(76.5),(76.5),,U6o.html
+6,BW92,U VI,U,92,5,odd,215885.8,215 885.8,,1.5,3/2,4.0,6p6(1S).7p,2P,,,,,,,,,(76.5),(76.5),,U6o.html

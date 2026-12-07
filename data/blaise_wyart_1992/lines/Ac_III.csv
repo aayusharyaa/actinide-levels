@@ -1,0 +1,9 @@
+source,spectrum,element,ion_charge,wavelength_nm,wavelength_medium,wavenumber_vac_cm,intensity_raw,E_odd_raw,J_odd_raw,E_even_raw,J_even_raw,odd_level_index,even_level_index,ritz_minus_obs_cm,ref_wavelengths,note,source_file
+BW92,Ac III,Ac,2,262.644,air,38062.998,1 000 h,38 063,3/2,0,1/2,6,0,0.002,,,Ac-Wv.html
+BW92,Ac III,Ac,2,268.29,air,37262.032,50 h,38 063,3/2,801,3/2,6,1,-0.032,,,Ac-Wv.html
+BW92,Ac III,Ac,2,295.255,air,33859.133,2 000 h,38 063,3/2,4 204,5/2,6,2,-0.033,,,Ac-Wv.html
+BW92,Ac III,Ac,2,339.278,air,29465.896,2 000 h,29 466,1/2,0,1/2,5,0,0.004,,,Ac-Wv.html
+BW92,Ac III,Ac,2,348.759,air,28664.891,3 000,29 466,1/2,801,3/2,5,1,0.009,,,Ac-Wv.html
+BW92,Ac III,Ac,2,441.309,air,22653.497,2 000 h,23 454,5/2,801,3/2,3,1,0.003,,,Ac-Wv.html
+BW92,Ac III,Ac,2,456.987,air,21876.329,3 000 h,26 080,7/2,4 204,5/2,4,2,-0.029,,,Ac-Wv.html
+BW92,Ac III,Ac,2,519.321,air,19250.552,8 h,23 454,5/2,4 204,5/2,3,2,0.048,,,Ac-Wv.html

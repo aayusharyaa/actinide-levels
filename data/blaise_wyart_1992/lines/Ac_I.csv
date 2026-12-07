@@ -1,0 +1,11 @@
+source,spectrum,element,ion_charge,wavelength_nm,wavelength_medium,wavenumber_vac_cm,intensity_raw,E_odd_raw,J_odd_raw,E_even_raw,J_even_raw,odd_level_index,even_level_index,ritz_minus_obs_cm,ref_wavelengths,note,source_file
+BW92,Ac I,Ac,0,417.998,air,23916.819,100,23 917,5/2,0,3/2,18,0,0.021,(57.3),,Ac-Wv.html
+BW92,Ac I,Ac,0,418.312,air,23898.866,20,23 899,5/2,0,3/2,17,0,-0.006,(57.3),,Ac-Wv.html
+BW92,Ac I,Ac,0,419.44,air,23834.596,20,26 066,3/2,2 231,5/2,21,1,0.014,(57.3),,Ac-Wv.html
+BW92,Ac I,Ac,0,438.453,air,22801.055,20 c,22 801,3/2,0,3/2,15,0,0.045,(57.3),,Ac-Wv.html
+BW92,Ac I,Ac,0,439.671,air,22737.892,20,24 969,7/2,2 231,5/2,19,1,-0.022,(57.3),,Ac-Wv.html
+BW92,Ac I,Ac,0,446.273,air,22401.522,20,22 402,1/2,0,3/2,14,0,-0.002,(57.3),,Ac-Wv.html
+BW92,Ac I,Ac,0,471.658,air,21195.873,10,21 196,5/2,0,3/2,13,0,-0.003,(57.3),,Ac-Wv.html
+BW92,Ac I,Ac,0,635.986,air,15719.271,20 c,17 951,5/2,2 231,5/2,11,1,0.009,(57.3),,Ac-Wv.html
+BW92,Ac I,Ac,0,669.127,air,14940.721,20 c,14 941,5/2,0,3/2,7,0,-0.001,(57.3),,Ac-Wv.html
+BW92,Ac I,Ac,0,729.04,air,13712.89,6 c,13 713,3/2,0,3/2,6,0,0.01,(57.3),,Ac-Wv.html

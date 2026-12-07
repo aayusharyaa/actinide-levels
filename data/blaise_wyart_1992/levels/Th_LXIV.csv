@@ -1,0 +1,5 @@
+index,source,spectrum,element,Z,ion_charge,parity,E_cm,E_raw,E_flag,J,J_raw,stat_weight,config,term,lande_g,lande_g_raw,isotope_shift_raw,hfs_W,hfs_A,hfs_B,component_1,component_2,ref_discovery,ref_identification,note,source_file
+0,BW92,Th LXIV,Th,90,63,even,0.0,0,,2.5,5/2,6.0,3p6.3d9,2D,,,,,,,,,,(87.3),,Th64.html
+1,BW92,Th LXIV,Th,90,63,even,1381900.0,1 381 900 ± 3 900,,1.5,3/2,4.0,3p6.3d9,2D,,,,,,,,,,(87.3),,Th64.html
+2,BW92,Th LXIV,Th,90,63,odd,5417400.0,5 417 400 ± 1 500,,1.5,3/2,4.0,3p5.3d10,2P,,,,,,,,,,(87.3),,Th64.html
+3,BW92,Th LXIV,Th,90,63,odd,12125300.0,12 125 300 ± 7 000,,0.5,1/2,2.0,3p5.3d10,2P,,,,,,,,,,(87.3),,Th64.html

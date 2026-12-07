@@ -1,0 +1,23 @@
+index,source,spectrum,element,Z,ion_charge,parity,E_cm,E_raw,E_flag,J,J_raw,stat_weight,config,term,lande_g,lande_g_raw,isotope_shift_raw,hfs_W,hfs_A,hfs_B,component_1,component_2,ref_discovery,ref_identification,note,source_file
+0,BW92,Es IV,Es,99,3,even,0.0,0,,8.0,8,17.0,5f10,5I,,,,,,,74 f10 5I,17 f10 3K2,(84.8),,,Es4.html
+1,BW92,Es IV,Es,99,3,even,9475.0,9 475,,5.0,5,11.0,5f10,,,,,,,,30 f10 5F,26 f10 3G2,(84.8),,,Es4.html
+2,BW92,Es IV,Es,99,3,even,10827.0,10 827,,7.0,7,15.0,5f10,5I,,,,,,,88 f10 5I,8 f10 3K2,(84.8),,,Es4.html
+3,BW92,Es IV,Es,99,3,even,11766.0,11 766,,2.0,2,5.0,5f10,,,,,,,,23 f10 3D1,22 f10 3P2,(84.8),,,Es4.html
+4,BW92,Es IV,Es,99,3,even,12622.0,12 622,,6.0,6,13.0,5f10,,,,,,,,37 f10 5I,20 f10 3H4,(84.8),,,Es4.html
+5,BW92,Es IV,Es,99,3,even,15814.0,15 814,,4.0,4,9.0,5f10,,,,,,,,45 f10 5F,27 f10 3F3,(84.8),,,Es4.html
+6,BW92,Es IV,Es,99,3,even,17320.0,17 320,,4.0,4,9.0,5f10,,,,,,,,21 f10 5I,19 f10 3F4,(84.8),,,Es4.html
+7,BW92,Es IV,Es,99,3,even,18489.0,18 489,,5.0,5,11.0,5f10,,,,,,,,43 f10 5I,26 f10 5F,(84.8),,,Es4.html
+8,BW92,Es IV,Es,99,3,even,19431.0,19 431,,8.0,8,17.0,5f10,,,,,,,,27 f10 3K2,21 f10 5I,(84.8),,,Es4.html
+9,BW92,Es IV,Es,99,3,even,19846.0,19 846,,6.0,6,13.0,5f10,5G,,,,,,,59 f10 5G,33 f10 5I,(84.8),,,Es4.html
+10,BW92,Es IV,Es,99,3,even,20284.0,20 284,,2.0,2,5.0,5f10,,,,,,,,45 f10 5D3,13 f10 5D1,(84.8),,,Es4.html
+11,BW92,Es IV,Es,99,3,even,20651.0,20 651,,4.0,4,9.0,5f10,,,,,,,,17 f10 3F8,13 f10 5G1,(84.8),,,Es4.html
+12,BW92,Es IV,Es,99,3,even,21683.0,21 683,,3.0,3,7.0,5f10,5F,,,,,,,65 f10 5H2,14 f10 5G1,(84.8),,,Es4.html
+13,BW92,Es IV,Es,99,3,even,22454.0,22 454,,1.0,1,3.0,5f10,,,,,,,,42 f10 5H2,15 f10 5K,(84.8),,,Es4.html
+14,BW92,Es IV,Es,99,3,even,23181.0,23 181,,5.0,5,11.0,5f10,,,,,,,,45 f10 5H2,12 f10 5G1,(84.8),,,Es4.html
+15,BW92,Es IV,Es,99,3,even,24892.0,24 892,,2.0,2,5.0,5f10,,,,,,,,31 f10 5L,9 f10 5K,(84.8),,,Es4.html
+16,BW92,Es IV,Es,99,3,even,25695.0,25 695,,9.0,9,19.0,5f10,3L,,,,,,,82 f10 5L,12 f10 7F,(84.8),,,Es4.html
+17,BW92,Es IV,Es,99,3,even,26058.0,26 058,,4.0,4,9.0,5f10,,,,,,,,28 f10 5D3,12 f10 5F2,(84.8),,,Es4.html
+18,BW92,Es IV,Es,99,3,even,26726.0,26 726,,7.0,7,15.0,5f10,,,,,,,,34 f10 5G2,14 f10 5H1,(84.8),,,Es4.html
+19,BW92,Es IV,Es,99,3,even,26787.0,26 787,,3.0,3,7.0,5f10,,,,,,,,41 f10 5L,9 f10 5K,(84.8),,,Es4.html
+20,BW92,Es IV,Es,99,3,even,29124.0,29 124,,6.0,6,13.0,,,,,,,,,22 f10 3H4,20 f10 5I,(84.8),,parity assumed from table,Es4.html
+21,BW92,Es IV,Es,99,3,even,29919.0,29 919,,10.0,10,21.0,,3M,,,,,,,91 f10 3M,8 f10 1N,(84.8),,parity assumed from table,Es4.html

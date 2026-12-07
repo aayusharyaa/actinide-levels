@@ -1,0 +1,8 @@
+index,source,spectrum,element,Z,ion_charge,parity,E_cm,E_raw,E_flag,J,J_raw,stat_weight,config,term,lande_g,lande_g_raw,isotope_shift_raw,hfs_W,hfs_A,hfs_B,component_1,component_2,ref_discovery,ref_identification,note,source_file
+0,BW92,U XV,U,92,14,even,0.0,0,,0.0,0,1.0,5d10,1S,,,,,,,,,(84.6),(84.6),,U15.html
+1,BW92,U XV,U,92,14,odd,832920.0,832 920,,1.0,1,3.0,5d9.5f,3P,,,,,,,,,(84.6),(84.6),,U15.html
+2,BW92,U XV,U,92,14,odd,868060.0,868 060,,1.0,1,3.0,5d9.6p,"(3/2,1/2)",,,,,,,,,(84.6),(84.6),,U15.html
+3,BW92,U XV,U,92,14,odd,903260.0,903 260,,1.0,1,3.0,5d9.5f,3D,,,,,,,,,(84.6),(84.6),,U15.html
+4,BW92,U XV,U,92,14,odd,925840.0,925 840,,1.0,1,3.0,5d9.6p,"(5/2,3/2)",,,,,,,,,(84.6),(84.6),,U15.html
+5,BW92,U XV,U,92,14,odd,987560.0,987 560,,1.0,1,3.0,5d9.6p,"(3/2,3/2)",,,,,,,,,(84.6),(84.6),,U15.html
+6,BW92,U XV,U,92,14,odd,1065420.0,l 065 420,,1.0,1,3.0,5d9.5f,1P,,,,,,,,,(84.6),(84.6),,U15.html

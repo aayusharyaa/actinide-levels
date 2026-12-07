@@ -1,0 +1,8 @@
+index,source,spectrum,element,Z,ion_charge,parity,E_cm,E_raw,E_flag,J,J_raw,stat_weight,config,term,lande_g,lande_g_raw,isotope_shift_raw,hfs_W,hfs_A,hfs_B,component_1,component_2,ref_discovery,ref_identification,note,source_file
+0,BW92,Ac III,Ac,89,2,even,0.0,0.0,,0.5,1/2,2.0,7s,2S,,,,,,,,,(57.3),(57.3),,Ac3e.html
+1,BW92,Ac III,Ac,89,2,even,801.0,801.0,,1.5,3/2,4.0,6d,2D,,,,,,,,,(57.3),(57.3),,Ac3e.html
+2,BW92,Ac III,Ac,89,2,even,4203.9,4 203.9,,2.5,5/2,6.0,6d,2D,,,,,,,,,(57.3),(57.3),,Ac3e.html
+3,BW92,Ac III,Ac,89,2,odd,23454.5,23 454.5,,2.5,5/2,6.0,5f,2F,,,,,,,,,(57.3),(57.3),,Ac3o.html
+4,BW92,Ac III,Ac,89,2,odd,26080.2,26 080.2,,3.5,7/2,8.0,5f,2F,,,,,,,,,(57.3),(57.3),,Ac3o.html
+5,BW92,Ac III,Ac,89,2,odd,29465.9,29 465.9,,0.5,1/2,2.0,7p,2P,,,,,,,,,(57.3),(57.3),,Ac3o.html
+6,BW92,Ac III,Ac,89,2,odd,38063.0,38 063.0,,1.5,3/2,4.0,7p,2P,,,,,,,,,(57.3),(57.3),,Ac3o.html
