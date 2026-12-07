@@ -1,8 +1,9 @@
 cff-version: 1.2.0
 message: >-
   Please cite the source of the values you use: for the Blaise & Wyart data,
-  the compilation below. Please also mention that you accessed them via
-  Actinide Levels, https://aayusharyaa.github.io/actinide-levels/.
+  the compilation below. If you used the interactive viewer on this dataset,
+  please mention that you accessed them via Actinide Levels,
+  https://aayusharyaa.github.io/actinide-levels/.
 title: "Actinide Levels: experimental energy levels of actinide atoms and ions"
 type: dataset
 authors:
