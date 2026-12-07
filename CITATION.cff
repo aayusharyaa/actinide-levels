@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the source of the values you use: for the Blaise & Wyart data,
+  the compilation below. Please also mention that you accessed them via
+  Actinide Levels, https://aayusharyaa.github.io/actinide-levels/.
+title: "Actinide Levels: experimental energy levels of actinide atoms and ions"
+type: dataset
+authors:
+  - family-names: Arya
+    given-names: Aayush
+    email: aayush.arya@nbi.ku.dk
+    orcid: "https://orcid.org/0000-0001-6782-407X"
+repository-code: "https://github.com/aayusharyaa/actinide-levels"
+url: "https://aayusharyaa.github.io/actinide-levels/"
+preferred-citation:
+  type: book
+  title: "Energy Levels and Atomic Spectra of Actinides"
+  authors:
+    - family-names: Blaise
+      given-names: Jean
+    - family-names: Wyart
+      given-names: Jean-François
+  collection-title: "Tables Internationales de Constantes Sélectionnées"
+  volume: 20
+  publisher:
+    name: "Tables Internationales de Constantes"
+  location:
+    name: Paris
+  year: 1992
+  isbn: "2-9506414-0-7"
