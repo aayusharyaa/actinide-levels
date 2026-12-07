@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Actinide Levels: energy levels and spectra of actinide atoms and ions (Blaise &amp; Wyart and later work)</title>
+<meta name="description" content="Searchable, downloadable experimental energy levels of actinide atoms and ions (Ac to Es, and Fr I), built on the Blaise &amp; Wyart compilation: level tables, Grotrian diagrams, partition functions and classified lines, as CSV.">
+<meta name="keywords" content="actinide energy levels, Blaise Wyart, atomic spectra, uranium, thorium, plutonium, curium, partition function, Grotrian diagram, kilonova opacity">
+<link rel="canonical" href="https://aayusharyaa.github.io/actinide-levels/">
+<link rel="stylesheet" href="style.css">
+<script src="js/theme.js"></script>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org", "@type":"Dataset",
+ "name":"Actinide Levels: experimental energy levels of actinide atoms and ions (incl. Blaise & Wyart, Energy Levels and Atomic Spectra of Actinides)",
+ "description":"Machine-readable tables (CSV/JSON) of experimental energy levels, Lande g-factors, isotope shifts, hyperfine constants and selected classified lines of actinide atoms and ions, transcribed from the Laboratoire Aime Cotton HTML edition of J. Blaise and J.-F. Wyart, Selected Constants: Energy Levels and Atomic Spectra of Actinides (Tables Internationales de Constantes, Paris, 1992).",
+ "creator":[{"@type":"Person","name":"Jean Blaise"},{"@type":"Person","name":"Jean-Francois Wyart"}],
+ "contributor":{"@type":"Person","name":"Aayush Arya","url":"https://aayusharya.gitlab.io"},
+ "isBasedOn":"J. Blaise and J.-F. Wyart, Energy Levels and Atomic Spectra of Actinides, Tables Internationales de Constantes Selectionnees vol. 20, Paris (1992)",
+ "keywords":["actinides","atomic energy levels","atomic spectroscopy","partition functions"],
+ "url":"https://aayusharyaa.github.io/actinide-levels/",
+ "distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://aayusharyaa.github.io/actinide-levels/data/all_levels.csv"}]
+}
+</script>
+</head>
+<body>
+<header>
+  <button class="button" id="theme-button">Theme: auto</button>
+  <h1>Actinide Levels</h1>
+  <p>Experimental energy levels and spectra of actinide species. This page was made to preserve the great compilation of
+     <b>J. Blaise &amp; J.-F. Wyart</b>, <i>Energy Levels and Atomic Spectra of Actinides</i> (Paris, 1992).
+       This webpage is under construction, and more modern measurements will included here in the future.</p>
+  <p class="note">Every value is credited to its source. If you use them, please cite those sources (see <a href="#" data-goto="about">About &amp; Citation</a>).</p>
+</header>
+<main>
+  <section class="panel">
+    <div id="element-buttons"></div>
+    <div id="ion-buttons"></div>
+  </section>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab" data-tab="levels">Levels</button>
+    <button class="tab" data-tab="diagram">Level diagram</button>
+    <button class="tab" data-tab="partition">Partition function</button>
+    <button class="tab" data-tab="lines">Lines</button>
+    <button class="tab" data-tab="downloads">Downloads</button>
+    <button class="tab" data-tab="about">About &amp; citation</button>
+  </nav>
+
+  <section id="view-levels" class="view"></section>
+  <section id="view-diagram" class="view"></section>
+  <section id="view-partition" class="view"></section>
+  <section id="view-lines" class="view"></section>
+  <section id="view-downloads" class="view"></section>
+  <section id="view-about" class="view"></section>
+</main>
+<div id="tooltip"></div>
+<footer>
+  Page maintained by
+  <a href="https://aayusharya.gitlab.io">Aayush Arya</a> &middot;
+  <a href="https://github.com/aayusharyaa/actinide-levels">Source &amp; issues on GitHub</a>.
+      Corrections welcome. <!-- Not affiliated with the authors or with Laboratoire Aim&eacute; Cotton / LuMIn. -->
+</footer>
+<script src="js/core.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/diagram.js"></script>
+<script src="js/partition.js"></script>
+<script src="js/lines.js"></script>
+<script src="js/pages.js"></script>
+<script>app.start();</script>
+</body>
+</html>

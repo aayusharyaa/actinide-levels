@@ -1,0 +1,13 @@
+{
+ "BW92": {
+  "key": "BW92",
+  "short": "Blaise & Wyart (1992)",
+  "citation": "J. Blaise and J.-F. Wyart, Energy Levels and Atomic Spectra of Actinides, International Tables of Selected Constants (Tables Internationales de Constantes S\u00e9lectionn\u00e9es), Vol. 20, Paris (1992); HTML edition, Laboratoire Aim\u00e9 Cotton",
+  "year": "1992",
+  "doi": "",
+  "ads_bibcode": "",
+  "url": "http://web2.lac.u-psud.fr/lac/Database/Contents.html",
+  "kind": "compilation",
+  "notes": "Experimental levels and selected lines; about 38% of levels have an unpublished discovery reference (unp.), i.e. the compilation is their primary publication"
+ }
+}
